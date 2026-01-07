@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="fa">
+<head>
+<meta charset="UTF-8">
+<title>Modern War Tech</title>
+
+<style>
+body {
+    margin: 0;
+    background-color: #0b0f14;
+    color: #e5e7eb;
+    font-family: Tahoma, sans-serif;
+}
+
+header {
+    text-align: center;
+    padding: 40px;
+    background: linear-gradient(90deg, #020617, #111827);
+}
+
+header h1 {
+    margin: 0;
+    font-size: 32px;
+    color: #38bdf8;
+}
+
+header p {
+    color: #9ca3af;
+}
+
+.container {
+    padding: 30px;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 20px;
+}
+
+.card {
+    background-color: #111827;
+    border-radius: 14px;
+    padding: 15px;
+    box-shadow: 0 0 20px rgba(0,0,0,0.6);
+}
+
+.card img {
+    width: 100%;
+    border-radius: 12px;
+}
+
+.card h2 {
+    margin-top: 10px;
+    color: #22d3ee;
+}
+
+.card p {
+    font-size: 14px;
+    line-height: 1.8;
+}
+
+.card ul {
+    padding-right: 18px;
+}
+
+.card li {
+    margin-bottom: 6px;
+    font-size: 14px;
+}
+
+footer {
+    text-align: center;
+    padding: 15px;
+    background-color: #020617;
+    font-size: 13px;
+    color: #9ca3af;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <h1>تجهیزات مدرن جنگی</h1>
+    <p>قدرت واقعی در میدان نبرد، نه روی کاغذ</p>
+</header>
+
+<div class="container">
+
+    <div class="card">
+        <img src="https://upload.wikimedia.org/wikipedia/commons/5/5f/F-22_Raptor_edit1.jpg" alt="F-22">
+        <h2>F-22 Raptor</h2>
+        <p>
+            این جنگنده برای نابودی دشمن قبل از ورود به نبرد نزدیک ساخته شده.
+            تمرکز اصلی آن روی کشف زودتر هدف و شلیک در فاصله دور است.
+        </p>
+        <ul>
+            <li>برتری کامل در نبرد دوربرد (BVR)</li>
+            <li>رادار AESA با کشف چند هدف همزمان</li>
+            <li>پنهانکاری عملیاتی بالا</li>
+            <li>عملیات شبکه‌محور</li>
+        </ul>
+    </div>
+
+    <div class="card">
+        <img src="https://upload.wikimedia.org/wikipedia/commons/3/3e/Dassault_Rafale.jpg" alt="Rafale">
+        <h2>Dassault Rafale</h2>
+        <p>
+            یک جنگنده چندمنظوره که در جنگ الکترونیک و عملیات ترکیبی
+            عملکرد بسیار بالایی دارد.
+        </p>
+        <ul>
+            <li>جنگ الکترونیک پیشرفته</li>
+            <li>انعطاف‌پذیری بالا در مأموریت‌ها</li>
+            <li>توان حمل انواع موشک‌های دوربرد</li>
+        </ul>
+    </div>
+
+    <div class="card">
+        <img src="https://upload.wikimedia.org/wikipedia/commons/6/6f/DF-17_missile_2019.jpg" alt="Hypersonic Missile">
+        <h2>موشک هایپرسونیک</h2>
+        <p>
+            این موشک‌ها با سرعت بسیار بالا طراحی شده‌اند تا سامانه‌های دفاعی
+            فرصت واکنش نداشته باشند.
+        </p>
+        <ul>
+            <li>سرعت چند برابر صوت</li>
+            <li>قابلیت مانور در مسیر</li>
+            <li>عبور از سپرهای دفاعی</li>
+        </ul>
+    </div>
+
+</div>
+
+<footer>
+    © 2025 Modern War Tech
+</footer>
+
+</body>
+</html>
